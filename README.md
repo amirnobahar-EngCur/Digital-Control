@@ -5,3 +5,5 @@ Students will learn how to sample continuous signals, design discrete controller
 as quantization, sampling rates, and computational delays. Essential for aspiring control engineers, this course equips you with 
 the hands-on skills needed to deploy reliable, high-performance control systems across modern industrial, robotic, and automotive 
 applications.
+To use it:
+click the green <> Code button and select Download ZIP.
